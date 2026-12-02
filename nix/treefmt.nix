@@ -22,7 +22,11 @@
         programs.nixfmt.enable = true;
         programs.rustfmt.enable = true;
         programs.shellcheck.enable = true;
-        programs.shfmt.enable = true;
+        programs.shfmt = {
+          enable = true;
+          indent_size = 2;
+          simplify = true;
+        };
         programs.just.enable = true;
         programs.mdformat.enable = true;
         programs.taplo = {
