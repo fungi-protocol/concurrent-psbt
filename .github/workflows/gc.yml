@@ -19,11 +19,11 @@ jobs:
       actions: write # REST cache deletes
       contents: read
     steps:
-      - uses: DeterminateSystems/nix-installer-action@9383ce2bf08796b65508822f5982f49151badc4e # main
-      - uses: Mic92/hestia@f1f4df2801140a36398ed423533c8460618539df # v3.0.1
+      - uses: DeterminateSystems/nix-installer-action@2559b44fed7d4fc978e8dd0e379661afb8b73590 # main
+      - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
         with:
           # The default, latest, would fetch a newer daemon than the action pin.
-          version: v3.0.1
+          version: v3.1.0
       - name: Run garbage collection
         run: '"$HESTIA_BIN" gc'
         env:

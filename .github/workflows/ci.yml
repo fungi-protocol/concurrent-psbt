@@ -29,11 +29,11 @@ jobs:
           ignore-missing-flake-lock: "false"
           fail-mode: "true"
           send-statistics: "false"
-      - uses: DeterminateSystems/nix-installer-action@9383ce2bf08796b65508822f5982f49151badc4e # main
-      - uses: Mic92/hestia@f1f4df2801140a36398ed423533c8460618539df # v3.0.1
+      - uses: DeterminateSystems/nix-installer-action@2559b44fed7d4fc978e8dd0e379661afb8b73590 # main
+      - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
         with:
           # The default, latest, would fetch a newer daemon than the action pin.
-          version: v3.0.1
+          version: v3.1.0
           # Do not upload paths that cache.nixos.org already serves.
           upstream-cache-filter: true
       - name: Validate commits (quick)
@@ -95,7 +95,7 @@ jobs:
         with:
           name: coverage-report
       - name: Upload the coverage report
-        uses: actions/upload-code-coverage@1c15be36fc3733ba839b1dd643bd9556e4426dc1 # v1
+        uses: actions/upload-code-coverage@2b21a77928be8d5168c2b9581a67f2adbebacc52 # v1
         with:
           file: cobertura.xml
           language: Rust
