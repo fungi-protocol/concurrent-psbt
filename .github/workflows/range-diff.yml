@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: fungi-protocol/post-range-diff-comment@b8681c9d0f72170e1049072984971fe0a82e4529 # main
+      - uses: fungi-protocol/post-range-diff-comment@e08beb42faa991aea7eab2b9fcc99cd3e74db3ee # main
